@@ -1,9 +1,4 @@
-Replace everything inside your current main.py with the code below. This version makes Swagger show a pasteable Request body box and keeps the required /build-corpus behavior.
 
-Then save with Ctrl + S, refresh http://127.0.0.1:8000/docs, click Try it out, paste the test JSON shown after the code, and click Execute.
-
-Put this in main.py
-python
 import hashlib
 import json
 import math
